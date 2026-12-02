@@ -7,7 +7,7 @@
 ## Phishing
 Phishing is a technique designed to attack human error instead of the software. Usually this is in the form of the attack pretending to be a trustworthy employee for a big company or someone of authority. Knowing where you bank, for example, is a potential way for attackers to get you to trust them. They often use lookalike domains and webpages that actually send your credentials to them while giving you an error. This is easy to do since you can rip the HTML and CSS of any website easily. Only ever give your information when you are 100% certain of the person you're speaking to. No company will call you with urgency asking for credentials; they don't really need need that. This is becoming much more sophisticated of an attack with the advancements of AI and face/voice deepfakes, so be careful.
 
-> www.phishingquiz.withgoogle.com/
+> https://phishingquiz.withgoogle.com/
 
 ## Weak/reused Passwords
 Weak passwords are easy to guess either using brute force or wordlists attacks using tools like *john the ripper*. Kaspersky, a cybersecurity solutions and research company, ran a test where they tried brute forcing accounts using real wordlists they got from the dark web. They found that 48% of account passwords could be cracked in under one minute, 60% in under an hour, and 68% in a day. Check if your password is A, already compromised, and B, strong enough to endure brute force attacks.
